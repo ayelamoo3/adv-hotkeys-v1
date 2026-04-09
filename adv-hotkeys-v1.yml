@@ -1,0 +1,7 @@
+name: Advanced Hotkeys (v1)
+description: Create Hotkeys for other pages/plugins in stashapp.
+version: 1.0
+ui:
+  javascript:
+    - index.js
+    
